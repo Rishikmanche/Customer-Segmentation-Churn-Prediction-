@@ -12,6 +12,9 @@ the IBM Telco Churn dataset.
 ## Tech Stack
 Python · pandas · scikit-learn · matplotlib · Streamlit
 
+## 🚀 Live Demo
+**[customer-segmentation-churn-prediction.streamlit.app](https://customer-segmentation-churn-prediction.streamlit.app)**
+
 ## Run Locally
 ```bash
 pip install -r requirements.txt
